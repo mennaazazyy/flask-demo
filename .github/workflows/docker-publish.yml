@@ -39,5 +39,5 @@ jobs:
         context: .
         push: true
         tags: |
-          mennaazazyy/flask-demo:${{ env.TAG }}
-          mennaazazyy/flask-demo:latest
+          mennaazazy/flask-demo:${{ env.TAG }}
+          mennaazazy/flask-demo:latest
